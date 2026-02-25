@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(pnpm approve-builds:*)",
+      "Bash(npx tsc:*)",
+      "Bash(pnpm --filter @dnm/web build:*)",
+      "Bash(pnpm test:*)",
+      "Bash(find:*)",
+      "Bash(dot_clean:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(wc:*)",
+      "Bash(pnpm build:*)"
+    ]
+  }
+}

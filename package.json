@@ -1,0 +1,22 @@
+{
+  "name": "dnm-krnl",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @dnm/web dev",
+    "build": "pnpm --filter @dnm/web build",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "worker:jobs": "tsx scripts/worker-jobs.ts",
+    "worker:outbox": "tsx scripts/worker-outbox.ts",
+    "worker": "tsx scripts/worker.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "@supabase/supabase-js": "^2.46.0",
+    "dotenv": "^16.4.0"
+  }
+}
